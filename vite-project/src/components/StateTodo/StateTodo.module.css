@@ -1,0 +1,11 @@
+.done {
+    text-decoration: line-through;
+    background-color: aliceblue;
+}
+
+.wrapper {
+    padding: 16px;
+    border: 2px solid black;
+}
+
+/* CSS Modulesを使う場合は、スタイリングの指定はクラス属性を使ってください */
